@@ -1,0 +1,15 @@
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+
+# Build files
+bin/
+obj/
+Debug/
+Release/
+
+# Temporary files
+*.tmp
+*.log
